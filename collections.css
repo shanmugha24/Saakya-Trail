@@ -1,0 +1,158 @@
+body{
+    margin: 0;
+    padding: 0%;
+}
+
+
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(38, 36, 36);
+    font-size: 20px;
+}
+
+.list-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+.nav-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+    background-color:#f2e7d8;
+    
+}
+.logo-container{
+    text-align: center;
+}
+.icon{
+    font-size: 30px;
+    padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.topwear-main-h{
+    text-align: center;
+    /* padding: 10px; */
+    margin-top: -45px;
+    font-size: 28px;
+    font-family: Fraunces, serif,Poppins, sans-serif
+;
+}
+.section{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    word-spacing: 10px;
+    
+}
+.topwear-img{
+    width: 240px;
+    /* height: 40vh; */
+    /* height: 60%; */
+    border-radius: 10px;
+}
+.main-topwear{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-radius: 10px;
+    
+
+}
+.topwear-container{
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+.topwear-para{
+    text-align: center;
+    padding: 10px;
+}
+.main-topwear{
+    margin: 20px;
+}
+.mmain{
+    background-color: #f2e7d8;
+    padding-bottom: 50px;
+}
+
+
+
+/* footer-section */
+
+
+.footer-container{
+    padding: 30px;
+
+}
+
+.Email{
+    font-size: 20px;
+    padding: 25px;
+    text-align: start;
+    background-color: transparent;
+    border-radius: 2px;
+}
+.footer-main{
+    display: flex;
+    justify-content: center;
+    flex-direction:row;
+    flex-wrap: wrap;
+    text-align: center;
+    background-color:#426350;
+}
+
+.footer-last{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color:#374a3f;
+    padding: 5px;
+}
+.icon-footer{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 5px;
+    /* background-color: ; */
+}
+.last{
+    color: #c6c6d7;
+    background-color: #374a3f;
+}
+
+
+.iicon{
+    position: fixed;
+    font-size: 30px;
+    right:0px;
+    bottom: 0;  
+    color: red;
+    
+}
+

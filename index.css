@@ -1,0 +1,302 @@
+
+
+
+
+
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(38, 36, 36);
+    font-size: 20px;
+}
+
+.list-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+.nav-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+    background-color:#f2e7d8;
+    
+}
+.logo-container{
+    text-align: center;
+}
+.icon{
+    font-size: 30px;
+    padding: 10px;
+}
+
+
+
+/* main page */
+
+
+
+.bg-container{
+    height: 100vh;
+    background-image: url(https://sakyaaboutique.com/cdn/shop/files/DSC08233b_3b722eb8-0233-4c40-8533-c5ae7c2bda4b.jpg?v=1760097704&width=2000);
+    background-size: cover;
+    background-attachment: fixed;
+    margin-top: -20px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    /* padding-left: 200px; */
+    /* text-align: center; */
+    color: aliceblue;
+    /* padding-left: 100px; */
+}
+.h1{
+    font-size: 4rem;
+    margin-bottom: 0px;
+}
+
+.festive-button{
+    padding: 15px;
+    font-size: 15px;
+    width: 200px;
+    border-radius: 10px ;
+    background-color:#f2e7d8 ;
+    margin-right: 20px;
+}
+
+.new-button{
+    padding: 15px;
+    font-size: 15px;
+    width: 200px;
+    border-radius: 10px ;
+    border: 2px solid white;
+    color: white;
+    background-color:transparent;
+}
+
+
+
+/* featured */
+
+
+.Featured-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    /* align-items: center; */
+    
+}
+.para{
+    text-align: center;
+}
+
+
+.feat-img{
+    border-radius: 15px;
+    /* display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; */
+    
+}
+.main{
+    background-color:#f2e7d8;
+    padding:15px;
+   
+}
+.body{
+    border: 1px solid black;
+    /* background-color:#f2e7d8; */
+     border-radius: 15px;
+     
+    
+}
+
+
+
+
+
+
+/* collections */
+
+
+
+
+.img-collec{
+    height: 30vh;
+    width: 200px;
+}
+
+.collection{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.collec-main{
+    background-color:#fbf9f7;
+    padding: 50px;
+}
+
+
+
+
+/* sorted collections */
+
+
+
+.sorted-heading{
+    background-color: #f2e7d8;
+    margin: 0%;
+    padding: 30px;
+}
+.sorted-img{
+    width: 14vw;
+    border-radius: 15px;
+    margin: 30px;
+}
+.sorted-main{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* gap: 20px; */
+    /* border-radius: 15px; */
+    background-color: #f2e7d8;
+
+}
+
+
+
+/* saakya blog */
+
+.blog-main{
+display: flex;
+/* align-items: center; */
+justify-content:center;
+gap: 30px;
+flex-direction: row;
+flex-wrap: wrap;
+background-color: #fbf9f7;
+}
+.blog-main2{
+display: flex;
+/* align-items: center; */
+justify-content:center;
+gap: 30px;
+flex-direction: row;
+flex-wrap: wrap;
+background-color: #fbf9f7;
+padding-bottom: 100px;
+}
+.saakya-h{
+    background-color: #fbf9f7;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 40px;
+}
+
+.saakyablog{
+    width: 500px;
+    border: 1px solid black;
+    padding: 30px;
+    text-align: justify;
+    margin-top: 30px;
+  
+    
+
+}
+
+
+.blog-main1{
+    background-color:#fbf9f7 ;
+}
+
+
+
+
+
+/* footer-section */
+
+
+.footer-container{
+    padding: 30px;
+
+}
+
+.Email{
+    font-size: 20px;
+    padding: 25px;
+    text-align: start;
+    background-color: transparent;
+    border-radius: 2px ;
+    border: 2px solid white;
+}
+.footer-main{
+    display: flex;
+    justify-content: center;
+    flex-direction:row;
+    flex-wrap: wrap;
+    text-align: center;
+    background-color:#426350;
+    color: white;
+}
+.footer-last{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color:#374a3f;
+    padding: 5px;
+    color: white;
+}
+.icon-footer{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 5px;
+    /* background-color: ; */
+}
+.last{
+    color: #c6c6d7;
+    background-color: #374a3f;
+}
+
+
+
+
+.iicon{
+    position: fixed;
+    font-size: 30px;
+    right:0px;
+    bottom: 0;  
+    color: red;
+    
+}
+
+
+
+
+
+
+
+
+
+
